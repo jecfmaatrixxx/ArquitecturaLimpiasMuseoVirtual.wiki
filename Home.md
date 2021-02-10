@@ -1,8 +1,23 @@
 # Sistema gestión de museo virtual
 ## Por: Jefferson Nuñez
-### Propuesta
-Ha surgido la necesidad de implementar un modulo de un museo virtual que permite a al personal del museo gestionar el material artístico, para que las personas aficionadas al arte puedan visualizar las exhibiciones dentro del sistema de museo virtual
-### Requisito
-**RF1** El sistema debe permitir al personal del museo crear exhibiciones mediante (ID, Nombre, Autor(es), fecha).
+### Objetivo Especifico
+Implementar un modulo de un museo virtual que permite al personal del museo gestionar el material artístico, para que las personas aficionadas al arte puedan visualizar las exhibiciones dentro del sistema de museo virtual.
+### Objetivo Generales
+* Gestionar las exhibiciones
+* Cargar el material artístico
+***
 
-**RF2** El sistema debe permitir al personal del museo cargar el material artístico(ID, nombre, tipo).
+### Requisitos
+* **RF1** El sistema debe permitir registrar una cuenta al personal del museo mediante un formulario el cual permita ingresar(Nombre, Apellido, Usuario, Correo, Contraseña).
+* **RF2** El sistema debe permitir al personal del museo logear con su usuario y contraseña.
+* **RF3** El sistema debe permitir al personal del museo crear exhibiciones mediante (ID, Nombre, fecha).
+* **RF4** El sistema debe permitir al personal del museo crear diferentes exposiciones dentro de una exhibición(ID, nombre, Autor(es),tipo).
+
+***
+
+### Diagrama de casos de usos
+***
+![Casos de uso](https://thumbs.subefotos.com/0fd77a42841aef9be006b8a2c3236955o.jpg)
+### Diagrama de clases
+
+
