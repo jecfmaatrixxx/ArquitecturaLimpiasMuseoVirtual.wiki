@@ -17,7 +17,7 @@ Implementar un modulo de un museo virtual que permite al personal del museo gest
 
 ### Diagrama de casos de usos
 ***
-![Casos de uso](https://thumbs.subefotos.com/0fd77a42841aef9be006b8a2c3236955o.jpg)
+![Casos de uso](https://fotos.subefotos.com/0fd77a42841aef9be006b8a2c3236955o.png)
 ### Diagrama de clases
-
+![diagrama de clases](https://fotos.subefotos.com/d14b4a6306a5acbe0c8bfece3a1ad780o.png)
 
